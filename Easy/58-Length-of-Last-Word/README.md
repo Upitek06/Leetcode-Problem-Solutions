@@ -14,6 +14,7 @@ To solve this problem, I used a standard comparison with a **placeholder**
 5. Then **subtract** `t-1 `from the initial variable.
 
 ## Solutions Languange
+- JavaScript
 - Python
 
 ## Complexity
