@@ -15,6 +15,7 @@ To solve this problem, I used a standard comparison with a **placeholder**
 
 ## Solutions Languange
 - JavaScript
+- TypeScript
 - Python
 
 ## Complexity
