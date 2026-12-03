@@ -18,6 +18,7 @@ To solve this problem, I used a standard comparison with a **placeholder**
 - TypeScript
 - Python
 - C++
+- GO
 
 ## Complexity
 - **Time Complexity**: `O(N)` — We iterate from `0` to `n` exactly once.
