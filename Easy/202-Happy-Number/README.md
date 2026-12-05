@@ -27,6 +27,7 @@ The approach I am using for this problem employs concise `recursion`.
 - Python
 - JavaScript
 - TypeScript
+- Go
 
 ## Complexity
 - **Time Complexity**: `O(log n)` — We perform a conditional loop, the value of which decreases by `n` with each iteration.
