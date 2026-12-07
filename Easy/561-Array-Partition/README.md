@@ -14,6 +14,7 @@ I solved this problem using a `greedy` approach
 ## Solutions Languange
 - C++
 - Python
+- JavaScript
 
 ## Complexity
 - **Time Complexity**: `O(N)` — We perform `N` iterations, as specified.
