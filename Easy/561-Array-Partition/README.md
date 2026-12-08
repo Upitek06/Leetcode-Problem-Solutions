@@ -15,6 +15,7 @@ I solved this problem using a `greedy` approach
 - C++
 - Python
 - JavaScript
+- TypeScript
 
 ## Complexity
 - **Time Complexity**: `O(N)` — We perform `N` iterations, as specified.
