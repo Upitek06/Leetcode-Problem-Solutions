@@ -16,7 +16,8 @@ I solved this problem using a `greedy` approach
 - Python
 - JavaScript
 - TypeScript
+- Go
 
 ## Complexity
-- **Time Complexity**: `O(N)` — We perform `N` iterations, as specified.
+- **Time Complexity**: `O(N)` — We loop as many times as the **length** of the **array**
 - **Space Complexity**: `O(1)` — We don't store as many variables as `N`.
