@@ -18,6 +18,7 @@ To solve this problem, we use the `**prefix sum**` and `greedy` approaches
 
 ## Solutions Languange
 - C++
+- Python
 
 ## Complexity
 - **Time Complexity**: `O(N log N)` — We perform `N` iterations, then perform half of `N` iterations
