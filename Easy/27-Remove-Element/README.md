@@ -20,6 +20,7 @@ The approach to solving this problem involves skipping the current `value` if it
 - C++
 - Python
 - JavaScript
+- TypeScript
 
 ## Complexity
 - **Time Complexity**: `O(N)` — We iterate `0` to `n` value
