@@ -28,6 +28,7 @@ The approach I used to solve this **sliding window** problem
 - C++
 - JavaScript
 - TypeScript
+- Go
 
 ## Complexity
 - **Time Complexity**: `O(N^2)` — We iterate from `i` to `n` and `j` to `n`.
