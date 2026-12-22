@@ -17,6 +17,7 @@ To solve this problem, I used a **loop** that runs through **each character.**
 - Python
 - C++
 - JavaScript
+- TypeScript
 
 ## Complexity
 - **Time Complexity**: `O(N)` — We iterate from `0` to `n` exactly once.
