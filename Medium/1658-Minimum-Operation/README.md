@@ -17,6 +17,7 @@ I used an **approach** that calculates the difference between the array **length
 
 ## Solutions Languange
 - Python
+- C++
 
 ## Complexity
 - **Time Complexity**: `O(N)` — We use **iteration** loop.
