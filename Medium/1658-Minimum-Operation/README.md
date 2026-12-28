@@ -19,6 +19,7 @@ I used an **approach** that calculates the difference between the array **length
 - Python
 - C++
 - JavaScript
+- TypeScript
 
 ## Complexity
 - **Time Complexity**: `O(N)` — We use **iteration** loop.
