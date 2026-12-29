@@ -20,6 +20,7 @@ I used an **approach** that calculates the difference between the array **length
 - C++
 - JavaScript
 - TypeScript
+- Go
 
 ## Complexity
 - **Time Complexity**: `O(N)` — We use **iteration** loop.
