@@ -18,6 +18,7 @@ To solve this problem, I used a **standard** iterative approach
 
 ## Solutions Languange
 - C++
+- Python
 
 ## Complexity
 - **Time Complexity**: `O(N)` — We use **iteration** loop.
